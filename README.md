@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sridhana28/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:panneerselvam.sr@northeastern.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:sridhanapanneerselvam@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://vol-surface-app-gp6vb8d2ohq9w5dawmddcy.streamlit.app/"><img src="https://img.shields.io/badge/Live%20app-Volatility%20Surface%20Explorer-0A1628?style=flat-square&logo=streamlit&logoColor=FFB000" alt="Volatility Surface Explorer"/></a>
   <img src="https://komarev.com/ghpvc/?username=SridhanaP&style=flat-square&color=FFB000&label=Profile%20views" alt="Profile views"/>
 </p>
